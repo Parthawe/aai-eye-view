@@ -992,3 +992,28 @@ summary {
   width: calc(var(--eye-side) * 2 + var(--gutter));
   top: min(50dvh, calc(var(--camera-space) - var(--eye-side) / 2));
 }
+
+.help-about {
+  border-bottom: 1px solid var(--rule);
+}
+.help-about summary {
+  padding-block: 16px;
+  font-size: 1.25rem;
+}
+.help-about > p {
+  padding-bottom: 20px;
+}
+.effect-guide {
+  margin: 0 0 24px;
+}
+.effect-guide dt {
+  font-weight: 700;
+  margin-top: 20px;
+}
+.effect-guide dd {
+  margin: 6px 0 0;
+}
+.help-instructions-title {
+  font-size: 1.5rem;
+  margin-top: 28px;
+}
